@@ -47,6 +47,8 @@ flowchart LR
 | choose a component for your own setup | [component map](docs/components.md) and [adoption guide](docs/adoption.md) |
 | understand private development, personal profiles and public releases | [development model](docs/development-model.md) |
 
+for a small hands-on start, try [one input → saved records → a new conversation](docs/first-result.md) (russian). it uses your existing file-capable agent and requires no new connector.
+
 ## the pieces
 
 | piece | purpose | source and present boundary |

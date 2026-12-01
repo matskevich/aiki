@@ -2,8 +2,8 @@
   "schema_version": 1,
   "product": "aiki",
   "channel": "public",
-  "version": "0.1.2",
-  "content_sha256": "3019afe4806948c6ef158b29abfb8201b17a6eda0b5b13eb579ed89905a8258d",
+  "version": "0.1.1-docs.1",
+  "content_sha256": "a4fa99808aabec94a423c5b3498dbc83720a5d308cfb70eca7aa595cefed4cfe",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/reality-case.yml",
@@ -47,7 +47,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "a58368ea639fe57aa6476b45212ac0e9034b62efafffbc4c8c2ea703065e18c6",
+      "sha256": "b51602734d85284bbfdd72d6e5d5440229a6d43e37f5d350c01359ee60a8a1f5",
       "executable": false
     },
     {
@@ -78,6 +78,11 @@
     {
       "path": "docs/development-model.md",
       "sha256": "1df5abb8a29fe5311da83978c0cadac1b52c96fc78d3739814e0d3de89a27b4a",
+      "executable": false
+    },
+    {
+      "path": "docs/first-result.md",
+      "sha256": "6e9acbfff81a11a8c31abde866af19e03d0259b06a5fb77b108737c9c482bc21",
       "executable": false
     },
     {
