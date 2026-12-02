@@ -2,8 +2,8 @@
   "schema_version": 1,
   "product": "aiki",
   "channel": "public",
-  "version": "0.1.2-hosting.1",
-  "content_sha256": "c03af391c281da574b1f52c9f527c5136acfe15a3ae43a4ee18a7ffb5836d3c8",
+  "version": "0.1.3-review.1",
+  "content_sha256": "03cbd1ee743a85be35d088d02d07012811a096f15037d42a5e5ee8d5c9f7a6d2",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/reality-case.yml",
@@ -32,7 +32,7 @@
     },
     {
       "path": "CURRENT.md",
-      "sha256": "23ad9628d2cbb018bd1093f9aea024821f4a49b10df01ca9eab29b41796772e0",
+      "sha256": "67f14c3b6836237e0a10aac838b07e9413e2065b94f605223c400454fddaa164",
       "executable": false
     },
     {
@@ -52,7 +52,7 @@
     },
     {
       "path": "ROADMAP.md",
-      "sha256": "53f8813621e791ab99e4f0a9cf8eb706635944bf223a2c31ad4e3fc34127bfa3",
+      "sha256": "fe820be0ff83bf6d4eec24412ef38a77ff1e28923b58713e5d4304be64f25e83",
       "executable": false
     },
     {
@@ -81,6 +81,11 @@
       "executable": false
     },
     {
+      "path": "docs/architecture-review.md",
+      "sha256": "d56e8c7915bac464b195d8baa021e49fa096d0a615791621f7cf19f62f612d74",
+      "executable": false
+    },
+    {
       "path": "docs/components.md",
       "sha256": "d3086ba92eeb5d74d3a3103252eab077bbf9d45762513bb22b5418c820cbbcd6",
       "executable": false
@@ -102,7 +107,7 @@
     },
     {
       "path": "docs/onboarding.md",
-      "sha256": "7748b84197f0f15fa937b228b90771252f84300957e94a0736790edab9b71b2b",
+      "sha256": "28a179f38fd1e70e4e858ff82d0ede7acb9f42d6432ba5e167609c4c116d6832",
       "executable": false
     },
     {
@@ -112,7 +117,7 @@
     },
     {
       "path": "docs/plugin-installation.md",
-      "sha256": "34ffef5c573871cd74b77e07e7637b9f6dacbcc13bb93e6866496e8ed27fad38",
+      "sha256": "e6dd894c14f8e4c73694d4f035f26b20aa1016346b0af5143d94a74a6f64d45f",
       "executable": false
     },
     {
@@ -146,8 +151,13 @@
       "executable": false
     },
     {
+      "path": "docs/telegram-activation.md",
+      "sha256": "ff615e2626374318a6c4ffb4d19ba1e70fd74f48646a1b08c52020836c96c925",
+      "executable": false
+    },
+    {
       "path": "docs/universal-plugin.md",
-      "sha256": "10ef19fce477d05c6596a9f8aae1b5f6ddba87ba38378427033df3cca4724801",
+      "sha256": "d881c203539c9949098949e40be0982fe6ddcfabfbbe932ceb8cbdf40cb20905",
       "executable": false
     },
     {
@@ -212,7 +222,7 @@
     },
     {
       "path": "registry/setups.json",
-      "sha256": "ef62ee6b2bbc0ea8c2fb4eec7dd8073f06d8929eefca8fa1e07d56881bf69bc9",
+      "sha256": "caecad503b0bdd076004f948b229caeaa9cc52491180998ba579b702acf200de",
       "executable": false
     },
     {

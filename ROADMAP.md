@@ -1,5 +1,12 @@
 # product outcomes
 
+next acceptance milestone, reviewed 2026-12-02: one independent installation
+completes useful messaging in the intended client and resumes a late ordinary
+reply after restart. the [architecture review](docs/architecture-review.md)
+orders the missing work: full activation, app/host adapters, canonical owner
+inputs and push, source recovery, then maintained binary updates. improve speed
+from measured transport/startup cost while preserving schema and action checks.
+
 converge our existing agents and consumer launchers on this same layer, retaining
 current health and other domain providers. attach specialist roles with scoped
 context and adopt one entry ourselves before claiming a repeatable friend setup.

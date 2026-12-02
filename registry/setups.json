@@ -13,7 +13,18 @@
       "infra_operation"
     ],
     "guide": "docs/universal-plugin.md",
-    "installation_acceptance": "not_verified"
+    "installation_acceptance": "not_verified",
+    "telegram_activation_contract": "docs/telegram-activation.md",
+    "telegram_default_acceptance": [
+      "account",
+      "useful_read",
+      "ordinary_incoming",
+      "same_task_wake",
+      "result_delivery",
+      "restart_recovery",
+      "duplicate_delivery"
+    ],
+    "search_only": "explicit narrower mode; no background reply readiness"
   },
   "profiles": [
     {
@@ -31,7 +42,8 @@
       ],
       "requirements": [
         "at least one connected messaging account for a messaging scenario",
-        "read and action permissions are separate settings; preserve provider guards"
+        "read and action permissions are separate settings; preserve provider guards",
+        "telegram default activation includes ordinary incoming events, same-task continuation, result and restart/deduplication; explicit search-only is narrower"
       ]
     },
     {
@@ -53,7 +65,8 @@
       ],
       "requirements": [
         "select one accepted native or aiki coordinator; never run two executors for the same effect",
-        "source observation, wake and result delivery must work end to end"
+        "source observation, wake and result delivery must work end to end",
+        "telegram default activation includes ordinary incoming events, same-task continuation, result and restart/deduplication; explicit search-only is narrower"
       ],
       "coordination_choices": {
         "host-native": {

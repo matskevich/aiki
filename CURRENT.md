@@ -14,6 +14,8 @@ reviewed: 2026-12-02. source ownership and two delivery channels are adopted.
 | full runtime adoption | separate provider/module work | no universal one-command personal-agent installation |
 | setup ladder | [scenario profiles](docs/setups.md) and local planner | profiles describe outcomes; provider onboarding and background execution need separate acceptance |
 | universal plugin | [one entry and profiles](docs/universal-plugin.md); narrow installer and update/rollback implemented | clean owner installation accepted for telegram and health-status reads; independent recipient and cloud/background acceptance remain open |
+| installation diagnostics | `aiki doctor` source implementation with isolated catalog probes and latency | catalogs do not verify accounts, events or continuation; full activation wizard remains open |
+| next release gates | [architecture review](docs/architecture-review.md) and [telegram activation](docs/telegram-activation.md) | required acceptance, source implementation and actual recipient results stay separate |
 | ready agents | [dated research](docs/ready-agents.md), 2026-12-02 | public sources and user reports; external product integrations not exercised |
 | peer modules | [deedkit and related sources](docs/peer-components.md), 2026-12-02; synthetic provider binding | source review and reuse proposal; no external code execution, account pairing or migration |
 | agent/domain composition | [specialists, health and own-consumer migration](docs/agents-and-domains.md) | existing domain routes inform source design; no bulk migration or new health grant claimed |
