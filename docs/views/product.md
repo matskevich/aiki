@@ -16,6 +16,16 @@ would need separate account isolation, access control, support and cost design.
 
 ## product shape
 
+one [universal plugin](../universal-plugin.md) is the delivery unit. ready agents
+and existing clients use that entry; capability profiles grow behind it.
+[market research](../ready-agents.md) informs when to use a native product,
+add aiki tools or enable a task module with one accountable coordinator.
+
+the proposed [setup ladder](../setups.md) separates immediate message context,
+guarded actions, unattended follow-through and cross-service/device compositions.
+it names the first delivery target and later packaging work without claiming
+those bundles are already installed or released.
+
 1. choose one useful scenario and the smallest sufficient set of pieces.
 2. obtain a working component from its owner and use your own account.
 3. reach one independently verified result.

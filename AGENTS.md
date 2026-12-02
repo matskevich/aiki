@@ -6,6 +6,10 @@ the entire private archive to answer a local question.
 
 ## route by intent
 
+for the first recipient experience, read `docs/onboarding.md` and the current
+delivery boundary. use the existing client and accepted connections. complete
+one useful stage; do not install the whole ladder or invent unavailable packages.
+
 | request | sources | acceptance |
 | --- | --- | --- |
 | explain what a person can do | functional and product views | a concrete outcome and its limits |

@@ -9,6 +9,7 @@
     ".gitignore",
     ".github/workflows/check.yml",
     "docs/*.md",
+    "assets/*.svg",
     "docs/views/*.md",
     "registry/*.json",
     "tools/*.py",

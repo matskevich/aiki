@@ -1,0 +1,24 @@
+{
+  "example_only": true,
+  "status": "integration_preparation_not_installed",
+  "provider_source": "https://github.com/GoSync-Inc/deedkit",
+  "reviewed_revision": "c792b5f1ee088349d93c7dff545606a8150733ab",
+  "aiki_entry": "unchanged",
+  "config_fragment": {
+    "providers": {
+      "deedkit-calendar": {
+        "transport": "http",
+        "url": "https://deedkit.example/mcp/modules/calendar",
+        "bearer_env": "DEEDKIT_AGENT_BEARER"
+      }
+    }
+  },
+  "requirements": [
+    "use the recipient's existing authorized deployment instead of the example hostname",
+    "inject the scoped provider credential into the adapter process, not into source or chat",
+    "register the resource and operator policy using the existing capability runtime",
+    "import exact live schemas; publish only reviewed read tools for the first acceptance",
+    "preserve provider permissions, source freshness and result evidence",
+    "this is a documented fragment, not a complete runtime config or installer"
+  ]
+}

@@ -1,5 +1,20 @@
 # product outcomes
 
+converge our existing agents and consumer launchers on this same layer, retaining
+current health and other domain providers. attach specialist roles with scoped
+context and adopt one entry ourselves before claiming a repeatable friend setup.
+the [migration model](docs/agents-and-domains.md) requires per-consumer acceptance,
+task continuity and rollback rather than a bulk permission/configuration change.
+
+deliver one [universal plugin](docs/universal-plugin.md), extending the existing
+gateway and stable capability catalog. [profiles](docs/setups.md) grow behind the
+same connection: messaging, scoped actions, follow-through and further services.
+ready agents can supply the host; avoid another coordinator when theirs suffices.
+the [market research](docs/ready-agents.md) separates vendor facts, reports and
+integration acceptance. the first portable target is the shared entry with
+telegram/whatsapp modules; independent account activation and adding a module
+without replacing the connection are acceptance requirements.
+
 1. a coherent source-owned product context, closed preview delivery and public
    artifact, with identical component vocabulary across mac and server agents.
 2. actual friend read access, a first useful installation and a concrete feedback
@@ -10,6 +25,11 @@
    compatibility, restart/update/rollback and useful outcome receipts.
 5. a second accepted composition and a stable update path that preserves local
    state and personal settings.
+
+the [peer component review](docs/peer-components.md) prioritizes module/build
+diagnostics, then a deedkit calendar provider behind the same entry. deeper
+archive search is an optional later capability. reuse provider sources without
+replacing accepted messaging identities or adding a second visible plugin.
 
 the maintainer agent handles case triage, source work, testing and candidate
 preparation. human involvement is reserved for meaningful product, access or

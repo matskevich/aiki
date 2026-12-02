@@ -2,8 +2,8 @@
   "schema_version": 1,
   "product": "aiki",
   "channel": "public",
-  "version": "0.1.1-docs.1",
-  "content_sha256": "a4fa99808aabec94a423c5b3498dbc83720a5d308cfb70eca7aa595cefed4cfe",
+  "version": "0.1.2-onboarding.1",
+  "content_sha256": "e75ce2923b327d75b6022e16d533ad010d9c633820c371123a06c7e177a501ed",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/reality-case.yml",
@@ -22,7 +22,7 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "9ab3f373670a760941ef3c2058d2438e6efbd8d92d519f6825beedef0aabc506",
+      "sha256": "379843c7059234a76c3a2c9c19f4dc2c57e1363af7e71594a617e466c201b0c4",
       "executable": false
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "path": "CURRENT.md",
-      "sha256": "0ba627f90628a904a59338e7d7a488444a14ee446d33a3cdccdcea36fc94071a",
+      "sha256": "23ad9628d2cbb018bd1093f9aea024821f4a49b10df01ca9eab29b41796772e0",
       "executable": false
     },
     {
@@ -42,22 +42,32 @@
     },
     {
       "path": "PRODUCT.md",
-      "sha256": "6ee8f50bad480adc621ab9ea66de1ef61e68f052be341516f515b4dbd5791480",
+      "sha256": "7eb5f5e593ec7ec62c828eea804a940855405805389866518371845516efbfa3",
       "executable": false
     },
     {
       "path": "README.md",
-      "sha256": "b51602734d85284bbfdd72d6e5d5440229a6d43e37f5d350c01359ee60a8a1f5",
+      "sha256": "61e224ccac1467ba36088fd934d46b8fb120bf13cbbbe11c1dce213c603c277c",
       "executable": false
     },
     {
       "path": "ROADMAP.md",
-      "sha256": "4bc69f2c117d7fc9b943ab0706c6f4c3f49f4680034b859c409aa2cd86c079da",
+      "sha256": "53f8813621e791ab99e4f0a9cf8eb706635944bf223a2c31ad4e3fc34127bfa3",
+      "executable": false
+    },
+    {
+      "path": "assets/onboarding.svg",
+      "sha256": "07db51a23849e6b026ab002525b608e7fe17d55f3816b39b19f9eed704b8b648",
       "executable": false
     },
     {
       "path": "docs/adoption.md",
       "sha256": "3cddf3edb9bd0d6c05bdde5c34d0facf47ce76d810e84fb68b750dc9596dce7d",
+      "executable": false
+    },
+    {
+      "path": "docs/agents-and-domains.md",
+      "sha256": "33cc21f8ebc565ba18338349f6019fa58e9ea783274ee04b4e963959e4dbd452",
       "executable": false
     },
     {
@@ -67,7 +77,7 @@
     },
     {
       "path": "docs/components.md",
-      "sha256": "a336c2cbbce94e559ad2179fce2fbf6d5b7b44e5f598a24a566f3296d7501985",
+      "sha256": "d3086ba92eeb5d74d3a3103252eab077bbf9d45762513bb22b5418c820cbbcd6",
       "executable": false
     },
     {
@@ -81,13 +91,28 @@
       "executable": false
     },
     {
-      "path": "docs/first-result.md",
-      "sha256": "6e9acbfff81a11a8c31abde866af19e03d0259b06a5fb77b108737c9c482bc21",
+      "path": "docs/friends.md",
+      "sha256": "e7068ee2164465272535537154b0a24473efa300f60e53a4eeee6414365e9da3",
       "executable": false
     },
     {
-      "path": "docs/friends.md",
-      "sha256": "e7068ee2164465272535537154b0a24473efa300f60e53a4eeee6414365e9da3",
+      "path": "docs/onboarding.md",
+      "sha256": "7748b84197f0f15fa937b228b90771252f84300957e94a0736790edab9b71b2b",
+      "executable": false
+    },
+    {
+      "path": "docs/peer-components.md",
+      "sha256": "f02483a6b059ed517755de005e65f9f42bc4a226d46796aa8ec9de638f1a7373",
+      "executable": false
+    },
+    {
+      "path": "docs/plugin-installation.md",
+      "sha256": "976e6af77a7f27222ce5e07cfa801b430351984f8f6daf589556f3262140bb6a",
+      "executable": false
+    },
+    {
+      "path": "docs/ready-agents.md",
+      "sha256": "3b076bee0ecf5f2097f8fb328ada00e28f4823101cc02226dd2f9fc0c2e3935a",
       "executable": false
     },
     {
@@ -101,13 +126,23 @@
       "executable": false
     },
     {
+      "path": "docs/setups.md",
+      "sha256": "b7e0fefb5d35b2f6a2ada66e7c32e2e599e28fdb32b652c163d4acb3824bfc72",
+      "executable": false
+    },
+    {
       "path": "docs/shared-skills.md",
       "sha256": "c55845de9ad400d61f95ddc87181aa60b68f358d6bce414c55ce3d2d4aaa4c43",
       "executable": false
     },
     {
       "path": "docs/status.md",
-      "sha256": "17e8bc37d9efbef3cd920b920d82aa9fdbd302c2078534f042544a63121085b6",
+      "sha256": "82ae21419b2bd299ca599deb3dd93e9fa921d41b288cc7c2cc11e2998cd022ea",
+      "executable": false
+    },
+    {
+      "path": "docs/universal-plugin.md",
+      "sha256": "10ef19fce477d05c6596a9f8aae1b5f6ddba87ba38378427033df3cca4724801",
       "executable": false
     },
     {
@@ -122,7 +157,7 @@
     },
     {
       "path": "docs/views/product.md",
-      "sha256": "9f950b7028ba00b48855051be9d80f5d259aa0801d06ea3189221727ed15a144",
+      "sha256": "af99588737cb95780d0a0cafc998ce540424aae7a46ff12ca4416b0d2dba0ecb",
       "executable": false
     },
     {
@@ -138,6 +173,11 @@
     {
       "path": "examples/acceptance.json",
       "sha256": "a4a3abfbb2c2cf9eb1c92562e787c878f3e51555e45d0d911dd928d85e81fc4f",
+      "executable": false
+    },
+    {
+      "path": "examples/deedkit-provider.json",
+      "sha256": "1e0704beaf71f18e9f5cac5675e02dd8acb97bdbbdb5f997961b0ec7004eb380",
       "executable": false
     },
     {
@@ -157,12 +197,17 @@
     },
     {
       "path": "registry/components.json",
-      "sha256": "ede0698c4fa01c9dfa9038eee43cdbccc856709f2c98106f99edb965ee9da719",
+      "sha256": "a83d90d1b0c4593f468ecc8b330cdd6f318f2b5e0e088b65f7fd995c2b12f628",
       "executable": false
     },
     {
       "path": "registry/public-files.json",
-      "sha256": "bb923b373ede273f23d181ef83d884a4743b04dfa0f521301c70df6a7a9ab5e7",
+      "sha256": "ee3cf7e71d98094dbac4f9195f962b46a6e1a7ee4dda0c48e26404dcea30b9be",
+      "executable": false
+    },
+    {
+      "path": "registry/setups.json",
+      "sha256": "ef62ee6b2bbc0ea8c2fb4eec7dd8073f06d8929eefca8fa1e07d56881bf69bc9",
       "executable": false
     },
     {
@@ -182,7 +227,7 @@
     },
     {
       "path": "tests/test_catalog.py",
-      "sha256": "bdaf67e019e0083d2afe407b9a34392d868a15a51b2acfe5444b13a926e4b73d",
+      "sha256": "28f0047fdbf8fd4614c7023489543023da3952f52bfc3a64ddafeccae69472bc",
       "executable": false
     },
     {
@@ -202,7 +247,12 @@
     },
     {
       "path": "tools/catalog.py",
-      "sha256": "158f726ae420493295978ed15ac3ce32f4f615fddc4641fdf91a92ff37068318",
+      "sha256": "649cbacc4c51973876f63e30467ec7cece83e55f46ff32af0a6c52166da031b3",
+      "executable": false
+    },
+    {
+      "path": "tools/plugin_install.py",
+      "sha256": "edf0e80e476e18c1d74eb8d18b568ea249ebff339c1d9b4f1a036af449da7355",
       "executable": false
     },
     {
