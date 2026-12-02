@@ -2,8 +2,8 @@
   "schema_version": 1,
   "product": "aiki",
   "channel": "public",
-  "version": "0.1.2-onboarding.1",
-  "content_sha256": "e75ce2923b327d75b6022e16d533ad010d9c633820c371123a06c7e177a501ed",
+  "version": "0.1.2-hosting.1",
+  "content_sha256": "c03af391c281da574b1f52c9f527c5136acfe15a3ae43a4ee18a7ffb5836d3c8",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/reality-case.yml",
@@ -22,7 +22,7 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "379843c7059234a76c3a2c9c19f4dc2c57e1363af7e71594a617e466c201b0c4",
+      "sha256": "ae56d1751a67f7f6ed7810a84d080690f3be3d6f834a575d683bc31a935d5edc",
       "executable": false
     },
     {
@@ -76,6 +76,11 @@
       "executable": false
     },
     {
+      "path": "docs/app-hosting.md",
+      "sha256": "ea9ac4a7f58579d36304c46801c97ecc5a73a1e3167e5c6ebb275ea8fd1b42f1",
+      "executable": false
+    },
+    {
       "path": "docs/components.md",
       "sha256": "d3086ba92eeb5d74d3a3103252eab077bbf9d45762513bb22b5418c820cbbcd6",
       "executable": false
@@ -107,7 +112,7 @@
     },
     {
       "path": "docs/plugin-installation.md",
-      "sha256": "976e6af77a7f27222ce5e07cfa801b430351984f8f6daf589556f3262140bb6a",
+      "sha256": "34ffef5c573871cd74b77e07e7637b9f6dacbcc13bb93e6866496e8ed27fad38",
       "executable": false
     },
     {

@@ -5,6 +5,10 @@ installer. it connects to existing provider services; it contains no account
 sessions, private context, clinical records or personal deployment addresses.
 providers keep their own setup, credentials and action controls.
 
+for chatgpt or claude apps using this installation from a macbook, follow
+[app hosting](app-hosting.md). a local client configuration does not connect
+an independently hosted app to that machine.
+
 ## first installation
 
 requires python 3.11+ with venv/pip, linux or macos. install in a separate private
