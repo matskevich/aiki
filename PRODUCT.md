@@ -33,6 +33,18 @@ distribution material. installing code gives no access to the maintainer's life.
 
 ## modules and levels
 
+the delivery unit is one universal aiki plugin with progressively enabled
+capabilities. existing or ready agents use that same entry; messaging, tasks and
+future services are modules behind it. [architecture](docs/universal-plugin.md),
+[profiles](docs/setups.md), [ready-agent research](docs/ready-agents.md).
+
+this is also the owner's common operational layer, not only an adoption kit.
+ready specialist agents attach a role and permitted context to the same entry.
+personal health and authorized care-case data remain domain-owned providers with
+separate access. existing consumers move toward that entry without losing their
+current tasks, account identities or permission boundaries.
+[agent composition and migration](docs/agents-and-domains.md).
+
 use the functional, product, usability, technical and infrastructure views in
 `docs/views/`. the catalog describes providers, devices, task coordination,
 observations, conversation, skills, attention, projections and domain consumers.

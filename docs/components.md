@@ -8,6 +8,9 @@ source owners rather than a mandatory stack.
 | --- | --- | --- | --- |
 | telegram | provider | none | conversation, tasks |
 | whatsapp | provider | none | conversation, tasks |
+| calendar | provider candidate: deedkit | none | operations, tasks; source-reviewed, integration not accepted |
+| personal-health | private domain provider | none | operations, tasks; separate owner authorization |
+| care-cases | authorized private domain provider | none | operations, tasks; source-owned case access |
 | catalog | runtime | none | providers and devices |
 | browser | runtime | none | device stages, tasks |
 | android | runtime | none | tasks, payments |

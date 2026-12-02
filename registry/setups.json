@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "status": "product_design_not_installer",
+  "plugin": {
+    "id": "aiki",
+    "entry_component": "catalog",
+    "stable_tools": [
+      "infra_discover",
+      "infra_describe",
+      "infra_read",
+      "infra_invoke",
+      "infra_report",
+      "infra_operation"
+    ],
+    "guide": "docs/universal-plugin.md",
+    "installation_acceptance": "not_verified"
+  },
+  "profiles": [
+    {
+      "id": "messaging",
+      "outcome": "find agreements and files, prepare replies and perform permitted messaging actions",
+      "required": [
+        "catalog",
+        "context-skills"
+      ],
+      "optional": [
+        "telegram",
+        "whatsapp",
+        "voice",
+        "conversation"
+      ],
+      "requirements": [
+        "at least one connected messaging account for a messaging scenario",
+        "read and action permissions are separate settings; preserve provider guards"
+      ]
+    },
+    {
+      "id": "follow-through",
+      "outcome": "retain one task, collect later responses and deliver the result after the client closes",
+      "required": [
+        "catalog",
+        "context-skills"
+      ],
+      "optional": [
+        "telegram",
+        "whatsapp",
+        "tasks",
+        "orchestration",
+        "watches",
+        "notifications",
+        "conversation",
+        "voice"
+      ],
+      "requirements": [
+        "select one accepted native or aiki coordinator; never run two executors for the same effect",
+        "source observation, wake and result delivery must work end to end"
+      ],
+      "coordination_choices": {
+        "host-native": {
+          "components": [],
+          "requirements": [
+            "host retains the task and can resume from the intended source and deliver its result"
+          ]
+        },
+        "aiki": {
+          "components": [
+            "orchestration",
+            "watches",
+            "notifications"
+          ],
+          "requirements": [
+            "install and accept the existing task runtime and its provider routes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "connected-work",
+      "outcome": "combine messaging with the person's calendar, documents, mail and projects",
+      "required": [
+        "catalog",
+        "context-skills"
+      ],
+      "optional": [
+        "telegram",
+        "whatsapp",
+        "operations",
+        "tasks",
+        "orchestration",
+        "watches",
+        "notifications",
+        "linear",
+        "media",
+        "voice",
+        "content",
+        "calendar"
+      ],
+      "requirements": [
+        "calendar has a source-reviewed provider candidate; email and document bindings still need their own providers and acceptance",
+        "preserve one canonical task when continuation is required"
+      ]
+    },
+    {
+      "id": "devices",
+      "outcome": "complete an authorized task using a browser or mobile application",
+      "required": [
+        "catalog",
+        "context-skills"
+      ],
+      "optional": [
+        "telegram",
+        "whatsapp",
+        "browser",
+        "android",
+        "payments",
+        "tasks",
+        "orchestration",
+        "watches",
+        "notifications",
+        "voice"
+      ],
+      "requirements": [
+        "an authorized execution host and device route",
+        "payment authority only when the task actually requires payment",
+        "reconcile in-flight effects before rerouting"
+      ]
+    },
+    {
+      "id": "health-context",
+      "outcome": "give an authorized specialist the permitted personal or care-case context through the same plugin",
+      "required": [
+        "catalog",
+        "context-skills"
+      ],
+      "optional": [
+        "personal-health",
+        "care-cases",
+        "operations",
+        "telegram",
+        "whatsapp",
+        "tasks",
+        "orchestration",
+        "watches",
+        "notifications"
+      ],
+      "requirements": [
+        "personal health and care-case permissions are separate; initial profile is read-only and every provider retains its authorization",
+        "recipient installations use their own sources; no maintainer health records travel with the plugin",
+        "specialist role and context references do not themselves grant account, case or treatment authority",
+        "preserve one canonical task when continuation is required"
+      ]
+    },
+    {
+      "id": "home-network",
+      "outcome": "diagnose household wi-fi/connectivity and perform separately permitted controller operations through the same entry",
+      "required": [
+        "catalog",
+        "context-skills"
+      ],
+      "optional": [
+        "operations",
+        "tasks",
+        "orchestration",
+        "watches",
+        "notifications"
+      ],
+      "requirements": [
+        "bind the existing installation-local network controller provider through the shared catalog",
+        "read and configuration-change capabilities have distinct grants and acceptance",
+        "controller credentials, topology and household identifiers remain private",
+        "prepare the exact target, connectivity impact and recovery route before a consequential network change"
+      ]
+    }
+  ]
+}

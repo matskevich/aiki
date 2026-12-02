@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2120" viewBox="0 0 1200 2120" role="img" aria-labelledby="title desc">
+<title id="title">aiki: последовательный опыт онбординга</title><desc id="desc">шесть возможностей за одним входом: telegram, whatsapp, постоянные задачи, браузер, android и специалисты. это путь подключения, а не утверждение, что всё уже установлено.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101826"/><stop offset="1" stop-color="#20182d"/></linearGradient></defs>
+<rect width="1200" height="2120" fill="url(#bg)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="64" y="72" fill="#b4f17f" font-size="29" letter-spacing="3">aiki / personal agi</text>
+<text x="64" y="150" fill="#f5f4fb" font-size="66" font-weight="700">сначала одно</text>
+<text x="64" y="228" fill="#f5f4fb" font-size="66" font-weight="700">маленькое чудо.</text>
+<text x="64" y="289" fill="#b7bbcc" font-size="29">один плагин · твои аккаунты · новые способности</text>
+<rect x="64" y="332" width="1072" height="238" rx="25" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.10"/>
+<rect x="64" y="358" width="5" height="183" rx="2" fill="#b4f17f"/>
+<text x="96" y="387" fill="#b4f17f" font-size="27" font-weight="700">01</text>
+<text x="160" y="387" fill="#b4f17f" font-size="27">telegram</text>
+<text x="96" y="442" fill="#f5f4fb" font-size="42" font-weight="700">найди договорённость</text>
+<text x="96" y="495" fill="#d5d6e0" font-size="29">«что решили по встрече? где сообщение?»</text>
+<text x="96" y="539" fill="#a9afc2" font-size="27">переписку больше не нужно переносить руками</text>
+<rect x="64" y="588" width="1072" height="238" rx="25" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.10"/>
+<rect x="64" y="614" width="5" height="183" rx="2" fill="#a7e8d2"/>
+<text x="96" y="643" fill="#a7e8d2" font-size="27" font-weight="700">02</text>
+<text x="160" y="643" fill="#a7e8d2" font-size="27">+ whatsapp</text>
+<text x="96" y="698" fill="#f5f4fb" font-size="42" font-weight="700">собери всё в одно дело</text>
+<text x="96" y="751" fill="#d5d6e0" font-size="29">«люди в одном чате, площадка - в другом»</text>
+<text x="96" y="795" fill="#a9afc2" font-size="27">один контекст вместо пересылок между приложениями</text>
+<rect x="64" y="844" width="1072" height="238" rx="25" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.10"/>
+<rect x="64" y="870" width="5" height="183" rx="2" fill="#9fcaff"/>
+<text x="96" y="899" fill="#9fcaff" font-size="27" font-weight="700">03</text>
+<text x="160" y="899" fill="#9fcaff" font-size="27">+ постоянные задачи</text>
+<text x="96" y="954" fill="#f5f4fb" font-size="42" font-weight="700">дождись ответа и вернись</text>
+<text x="96" y="1007" fill="#d5d6e0" font-size="29">«согласуй время. я пока займусь своим»</text>
+<text x="96" y="1051" fill="#a9afc2" font-size="27">дело продолжится после ответа и закрытия чата</text>
+<rect x="64" y="1100" width="1072" height="238" rx="25" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.10"/>
+<rect x="64" y="1126" width="5" height="183" rx="2" fill="#b9acff"/>
+<text x="96" y="1155" fill="#b9acff" font-size="27" font-weight="700">04</text>
+<text x="160" y="1155" fill="#b9acff" font-size="27">+ браузер / домашний хост</text>
+<text x="96" y="1210" fill="#f5f4fb" font-size="42" font-weight="700">сделай через сайт</text>
+<text x="96" y="1263" fill="#d5d6e0" font-size="29">«подбери три лампы и подготовь корзину»</text>
+<text x="96" y="1307" fill="#a9afc2" font-size="27">появляется результат в нужном сервисе</text>
+<rect x="64" y="1356" width="1072" height="238" rx="25" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.10"/>
+<rect x="64" y="1382" width="5" height="183" rx="2" fill="#e0a7f3"/>
+<text x="96" y="1411" fill="#e0a7f3" font-size="27" font-weight="700">05</text>
+<text x="160" y="1411" fill="#e0a7f3" font-size="27">+ android и разрешённая оплата</text>
+<text x="96" y="1466" fill="#f5f4fb" font-size="42" font-weight="700">закажи из приложения</text>
+<text x="96" y="1519" fill="#d5d6e0" font-size="29">«проверь цену, оформи и отследи доставку»</text>
+<text x="96" y="1563" fill="#a9afc2" font-size="27">агент умеет действовать и в мобильных приложениях</text>
+<rect x="64" y="1612" width="1072" height="238" rx="25" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.10"/>
+<rect x="64" y="1638" width="5" height="183" rx="2" fill="#f2bf9e"/>
+<text x="96" y="1667" fill="#f2bf9e" font-size="27" font-weight="700">06</text>
+<text x="160" y="1667" fill="#f2bf9e" font-size="27">+ нужные тебе специалисты</text>
+<text x="96" y="1722" fill="#f5f4fb" font-size="42" font-weight="700">собери своё</text>
+<text x="96" y="1775" fill="#d5d6e0" font-size="29">«контент, документы, дом, личный контекст»</text>
+<text x="96" y="1819" fill="#a9afc2" font-size="27">подключаем следующий модуль под твой интерес</text>
+<text x="64" y="1935" fill="#c9cbda" font-size="27">карта пути. каждый шаг подключаем и проверяем отдельно</text>
+<text x="64" y="1981" fill="#a9afc2" font-size="25">начать можно с ноутбука. mac mini и android - позднее</text>
+<text x="64" y="2052" fill="#b4f17f" font-size="33">https://github.com/matskevich/aiki</text>
+</g></svg>

@@ -37,6 +37,49 @@ class CatalogContract(unittest.TestCase):
         self.assertEqual(result.returncode, 2)
         self.assertIn("unknown component: unknown-piece", result.stderr)
 
+    def test_setup_growth_keeps_one_plugin_and_does_not_enable_other_accounts(self):
+        first = self.invoke("setup", "messaging", "--add", "telegram")
+        second = self.invoke("setup", "messaging", "--add", "telegram", "whatsapp")
+        self.assertEqual(first.returncode, 0, first.stderr)
+        self.assertEqual(second.returncode, 0, second.stderr)
+        a, b = json.loads(first.stdout), json.loads(second.stdout)
+        self.assertEqual(a["plugin"], b["plugin"])
+        self.assertEqual(a["plugin"]["id"], "aiki")
+        self.assertNotIn("whatsapp", [c["id"] for c in a["ordered_components"]])
+        self.assertIn("whatsapp", [c["id"] for c in b["ordered_components"]])
+        self.assertEqual(b["execution"], "none")
+        self.assertEqual(b["plugin"]["installation_acceptance"], "not_verified")
+
+    def test_coordinator_choices_reuse_entry_without_silently_adding_an_executor(self):
+        native = self.invoke("setup", "follow-through", "--coordinator", "host-native", "--add", "telegram")
+        owned = self.invoke("setup", "follow-through", "--coordinator", "aiki", "--add", "telegram")
+        self.assertEqual(native.returncode, 0, native.stderr)
+        self.assertEqual(owned.returncode, 0, owned.stderr)
+        a, b = json.loads(native.stdout), json.loads(owned.stdout)
+        self.assertEqual(a["plugin"], b["plugin"])
+        self.assertNotIn("tasks", [c["id"] for c in a["ordered_components"]])
+        self.assertTrue({"tasks", "orchestration", "watches", "notifications"} <=
+                        {c["id"] for c in b["ordered_components"]})
+        for module in ["orchestration", "conversation"]:
+            result = self.invoke("setup", "follow-through", "--coordinator", "host-native", "--add", module)
+            self.assertEqual(result.returncode, 2)
+            self.assertIn("task executor", result.stderr)
+
+    def test_setup_rejects_unoffered_modules_and_unknown_profiles(self):
+        for args in [("setup", "missing"), ("setup", "messaging", "--add", "payments")]:
+            result = self.invoke(*args)
+            self.assertEqual(result.returncode, 2)
+
+    def test_check_validates_setup_references(self):
+        with tempfile.TemporaryDirectory() as directory:
+            data = json.loads((ROOT / "registry/setups.json").read_text())
+            data["profiles"][0]["optional"].append("nonexistent-provider")
+            path = Path(directory) / "setups.json"
+            path.write_text(json.dumps(data))
+            result = self.invoke("--setups", str(path), "check")
+            self.assertEqual(result.returncode, 2)
+            self.assertIn("unknown setup component", result.stderr)
+
     def test_metadata_cannot_masquerade_as_live_probe(self):
         catalog = self.source()
         catalog["components"][0]["live_status"] = "ready"

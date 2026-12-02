@@ -36,6 +36,10 @@ flowchart LR
 
 ## find your entry
 
+start with the [six-step experience](docs/onboarding.md): one useful telegram
+read, then new outcomes through the same plugin. installation availability is
+marked separately from the product path.
+
 | what you want | start here |
 | --- | --- |
 | understand what the system does | [functional view](docs/views/functional.md) |
@@ -46,8 +50,6 @@ flowchart LR
 | let an agent navigate or contribute | [agent entry](AGENTS.md) and [agent operating guide](docs/agents.md) |
 | choose a component for your own setup | [component map](docs/components.md) and [adoption guide](docs/adoption.md) |
 | understand private development, personal profiles and public releases | [development model](docs/development-model.md) |
-
-for a small hands-on start, try [one input → saved records → a new conversation](docs/first-result.md) (russian). it uses your existing file-capable agent and requires no new connector.
 
 ## the pieces
 

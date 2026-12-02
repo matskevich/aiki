@@ -338,6 +338,70 @@
       "independent_acceptance": "not_verified",
       "live_status": "not_checked",
       "recipe": "docs/adoption.md"
+    },
+    {
+      "id": "calendar",
+      "title": "calendar provider candidate: google and icloud availability",
+      "role": "provider",
+      "source": {
+        "repository": "https://github.com/GoSync-Inc/deedkit",
+        "visibility": "public"
+      },
+      "requires": [],
+      "optional": [
+        "operations",
+        "tasks"
+      ],
+      "packaging": "experimental source module; optional DeedKit provider binding prepared; portable aiki integration not yet accepted",
+      "independent_acceptance": "not_verified",
+      "live_status": "not_checked",
+      "recipe": "docs/peer-components.md",
+      "reviewed_revision": "c792b5f1ee088349d93c7dff545606a8150733ab",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "id": "personal-health",
+      "title": "private personal health context and source status",
+      "role": "domain",
+      "source": {
+        "repository": "https://github.com/matskevich/personal-health",
+        "visibility": "private"
+      },
+      "requires": [],
+      "optional": [
+        "operations",
+        "tasks"
+      ],
+      "packaging": "existing owner domain route; independent recipient packaging and common-entry migration require acceptance",
+      "independent_acceptance": "not_verified",
+      "live_status": "not_checked",
+      "recipe": "docs/agents-and-domains.md",
+      "access_requirements": [
+        "personal-health:read",
+        "source-owned authorization; exact permitted person/case sources; no inherited maintainer data"
+      ]
+    },
+    {
+      "id": "care-cases",
+      "title": "authorized care-case context and source evidence",
+      "role": "domain",
+      "source": {
+        "repository": "https://github.com/matskevich/friends_health_OS",
+        "visibility": "private"
+      },
+      "requires": [],
+      "optional": [
+        "operations",
+        "tasks"
+      ],
+      "packaging": "existing owner domain route; independent recipient packaging and common-entry migration require acceptance",
+      "independent_acceptance": "not_verified",
+      "live_status": "not_checked",
+      "recipe": "docs/agents-and-domains.md",
+      "access_requirements": [
+        "health:read",
+        "source-owned authorization; exact permitted person/case sources; no inherited maintainer data"
+      ]
     }
   ]
 }
