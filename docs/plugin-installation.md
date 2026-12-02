@@ -51,12 +51,25 @@ launcher. a module binding cannot silently be replaced with another route.
 ```sh
 ~/.local/share/aiki/bin/aiki --home ~/.local/share/aiki connect telegram --provider /private/telegram-provider.json
 ~/.local/share/aiki/bin/aiki --home ~/.local/share/aiki status
+~/.local/share/aiki/bin/aiki --home ~/.local/share/aiki doctor telegram --timeout 15
 ```
 
 the command imports the provider's exact explicitly read-only tools. writes are
 not enabled by default. an operator can select an exact write tool with
 `--write-tool TOOL_NAME`; its original confirmation parameters and provider policy
 still apply. a catalog import is not a verified account operation.
+
+`doctor` probes selected enabled provider catalogs independently, with bounded
+concurrency and timeout. it reports catalog latency without invoking tools or
+printing provider errors that may contain private values. disabled modules are
+not started. with no module argument it probes the configured enabled modules.
+account, useful read, incoming events, continuation and recovery remain explicitly
+unverified by that catalog probe. `status` only reads local enablement.
+
+normal telegram activation follows the [activation contract](telegram-activation.md):
+read, ordinary incoming events, same-task wake, result and restart/deduplication.
+search-only is an explicit narrower mode. the current kit does not yet implement
+the complete provider-owned login and event acceptance wizard.
 
 adding another module uses the same command with its own name and provider
 binding. the existing mcp session discovers it through `infra_discover` without

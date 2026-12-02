@@ -5,6 +5,10 @@ recipient's agent. setups are capability profiles behind that connection.
 adding whatsapp, tasks or a future provider should not require installing a new
 aiki plugin or replacing the agent the person already uses.
 
+normal telegram setup includes the full [activation contract](telegram-activation.md).
+catalog reachability or one read is not full installation acceptance. use the
+[architecture review](architecture-review.md) for the next implementation gates.
+
 ## reuse the existing mechanism
 
 the owning implementation already has a messaging gateway over existing
