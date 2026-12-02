@@ -9,6 +9,8 @@ the entire private archive to answer a local question.
 for the first recipient experience, read `docs/onboarding.md` and the current
 delivery boundary. use the existing client and accepted connections. complete
 one useful stage; do not install the whole ladder or invent unavailable packages.
+for chatgpt/claude apps and a macbook host, read `docs/app-hosting.md` first.
+local stdio acceptance does not accept a cloud or phone client.
 
 | request | sources | acceptance |
 | --- | --- | --- |
