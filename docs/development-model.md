@@ -38,6 +38,19 @@ observe its next useful outcome, and keep known limitations explicit. the
 maintainer agent handles routine triage and candidate preparation. the owner
 supplies meaningful product, access or authority decisions when required.
 
+capture installation friction through the existing private learning ingress as
+it occurs; the existing review consumes it without a second model schedule.
+for each accepted reusable correction, retain its owning source change and
+focused check, candidate digest, delivered version, actual client reload and
+next observed use. keep undelivered or unobserved steps open in the originating
+case. do not report an archived signal or a changed skill file as recipient
+adoption. refresh already installed recipients as well as future kits, preserving
+their personal profiles, explicit authority and pending operations. automatic
+rollout is only claimed for an installed and accepted update job.
+
+the [recipient recovery guide](recipient-recovery.md) defines what their agents
+can diagnose and repair and what remains the hosted operator's responsibility.
+
 ## promotion
 
 select exact files at a source revision privately. separate personal policy and
@@ -67,3 +80,18 @@ privately. see the [mit license](https://opensource.org/license/mit).
 
 scans and tests reduce risk without proving the absence of every vulnerability.
 a deployed account boundary must hold even when the general mechanism is public.
+
+## close the learning delivery
+
+an originating case should identify the owning change, its tested source,
+sealed delivery version, recipient update and the instructions actually loaded
+by that client. versioned `aiki_guidance` makes the current server's shared text
+readable through the connection. a fetched skill is evidence of transport;
+observed decisions establish whether it helped. keep personal source evidence
+in the original case and send only the reviewed general mechanism downstream.
+
+use the existing issue and learning ingress for any remaining transition. a
+saved signal, passing source test or prepared archive cannot substitute for a
+published delivery or actual recipient loading. continue a current explicit
+improvement through the authorized delivery path; do not make a new recurring
+publisher or ask friends to produce another report merely to complete a ledger.

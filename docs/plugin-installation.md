@@ -5,6 +5,11 @@ installer. it connects to existing provider services; it contains no account
 sessions, private context, clinical records or personal deployment addresses.
 providers keep their own setup, credentials and action controls.
 
+the archive also includes portable skills and an agent entry for integrating them
+with the recipient's personal instructions. follow the
+[behavior and permission contract](behavior-and-permissions.md): tools, loaded
+instructions, authority and an accepted useful scenario are distinct parts of setup.
+
 for chatgpt or claude apps using this installation from a macbook, follow
 [app hosting](app-hosting.md). a local client configuration does not connect
 an independently hosted app to that machine.
@@ -28,6 +33,29 @@ until a selected account provider is connected.
 your agent can perform these steps from the kit's `AGENTS.md`. account pairing
 or oauth stays with the account owner and the provider's normal procedure.
 connecting an agent is not permission to read every account or act on it.
+
+## load shared skills
+
+the kit includes the shared skill files under `skills/`. after installation,
+list the current copies for your agent:
+
+```sh
+~/.local/share/aiki/bin/aiki skills
+```
+
+the same connection exposes `aiki_guidance` for local and remote clients. call it
+without arguments to list shared skills, then with `skill` set to the relevant
+name to read its entry and references. the response carries the package version
+and content hash. retain that hash as `known_sha256` on a later check to avoid
+reloading unchanged text. the server's initialization instructions identify this
+route; personal profiles and provider state are never returned by it.
+
+for shared setup and agent handoffs, load `conversation-coordination` through
+that tool or from the local list. point the agent to the active release's file instead of copying it into
+a personal profile. keep custom instructions and skills in your own project.
+updates and rollback select the skills shipped with the active wheel. an
+existing installation needs the installer from this kit once to accept wheels
+that bundle skill files. then keep using its normal update and rollback commands.
 
 ## add a provider behind the same entry
 
