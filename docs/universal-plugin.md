@@ -6,6 +6,9 @@ adding whatsapp, tasks or a future provider should not require installing a new
 aiki plugin or replacing the agent the person already uses.
 
 normal telegram setup includes the full [activation contract](telegram-activation.md).
+the [behavior and permission contract](behavior-and-permissions.md) also belongs
+in the recipient kit: assistant identity, prior authority, scoped actions and
+actual continuation must travel with the tools.
 catalog reachability or one read is not full installation acceptance. use the
 [architecture review](architecture-review.md) for the next implementation gates.
 

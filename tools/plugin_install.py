@@ -19,6 +19,7 @@ from urllib.parse import urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, build_opener
 
 MODULES = {"__init__.py", "aiki_plugin.py", "capabilities.py", "capability_service.py", "mcp_server.py", "codex_mcp.py"}
+OPTIONAL_MODULES = {"aiki_host.py"}
 MAX_WHEEL = 5 * 1024 * 1024
 
 
@@ -86,9 +87,12 @@ def inspect_wheel(path):
         metadata = []
         for name in names:
             parts = name.split("/")
+            if (re.fullmatch(r"agent_connectors/skills/[a-z0-9]+(?:-[a-z0-9]+)*/SKILL\.md", name)
+                    or name == "agent_connectors/skills/attention-and-authority/references/messaging-targets.md"):
+                continue
             if len(parts) != 2 or parts[1] in {"", ".", ".."}:
                 raise ValueError("unexpected_wheel_path")
-            if parts[0] == "agent_connectors" and parts[1] in MODULES:
+            if parts[0] == "agent_connectors" and parts[1] in MODULES | OPTIONAL_MODULES:
                 actual.add(parts[1])
             elif re.fullmatch(r"aiki_plugin-[a-zA-Z0-9._+]+\.dist-info", parts[0]):
                 if parts[1] not in {"METADATA", "WHEEL", "entry_points.txt", "RECORD"}:
@@ -97,7 +101,7 @@ def inspect_wheel(path):
                     metadata.append(archive.read(name).decode())
             else:
                 raise ValueError("wheel_outside_reviewed_plugin_boundary")
-        if actual != MODULES or len(metadata) != 1 or "\nName: aiki-plugin\n" not in "\n" + metadata[0]:
+        if not MODULES <= actual or len(metadata) != 1 or "\nName: aiki-plugin\n" not in "\n" + metadata[0]:
             raise ValueError("incomplete_plugin_wheel")
 
 

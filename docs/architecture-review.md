@@ -18,6 +18,12 @@ still need their own acceptance. prioritize that missing path before new domains
 
 ## next implementation gates
 
+the [behavior and permission contract](behavior-and-permissions.md) covers a
+cross-layer release gap: read-only tool access alone does not carry the
+maintainer's delegated execution behavior. skills are now bundled and tool
+selection is visible; provider authority and actual recipient behavior still
+need their own acceptance.
+
 | order | observed gap | source change | acceptance |
 | --- | --- | --- | --- |
 | 1 | local configuration and a successful tools/list do not establish an installed experience | installer state machine for account, read, ordinary events, same-task wake, result and recovery; consume the provider's actual health/auth contract | first recipient completes the flow with their own account, including a late ordinary reply after client close and restart |

@@ -25,6 +25,23 @@ code access does not authorize sharing another person's data or operating their
 accounts. retain private provenance outside exported artifacts and use the
 installation's existing learning ingress rather than creating another model loop.
 
+capture useful installation friction when it happens, while continuing the
+person's task. keep the observed symptom, source and outcome separate from the
+proposed explanation. use the existing private ingress or a durable local outbox;
+do not make the recipient re-enter feedback as an issue. unchanged conditions do
+not justify another model pass or another request for permission.
+
+follow a transferable improvement through its actual consumers: owning source,
+tested candidate, delivered version, instructions loaded by the current client,
+then observed useful behavior. a correction that supplies a clear missing step
+changes the current action first; recording a lesson cannot substitute for it.
+retain the installation and version at each step;
+an archive receipt cannot stand in for loading or use. update an existing lesson
+instead of accumulating duplicate rules. the maintainer owns common package
+repairs; recipient agents preserve their private profile and repair only the
+installation they are authorized to manage. see the product's
+`docs/recipient-recovery.md` for the diagnostic handoff and recovery boundary.
+
 if private material arrives in a feedback surface, stop reproducing it and check
 its actual visibility. use the installation's authorized restriction or redaction
 route when available. do not promise deletion or wider sharing without authority

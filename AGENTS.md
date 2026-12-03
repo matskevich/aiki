@@ -28,6 +28,9 @@ do not copy a provider here to avoid its review or release process. when a sourc
 is private or unavailable, preserve that boundary instead of inventing an api or
 claiming an installation.
 
+for chat handoffs, group setup and replies to people or other agents, read
+[conversation coordination](skills/conversation-coordination/SKILL.md).
+
 ## operating rules
 
 - recover the goal, current facts, authority, existing executor and uncertain

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "product": "aiki",
   "channel": "public",
-  "version": "0.1.3-review.1",
-  "content_sha256": "03cbd1ee743a85be35d088d02d07012811a096f15037d42a5e5ee8d5c9f7a6d2",
+  "version": "0.1.7-learning.2",
+  "content_sha256": "9d6670741b78ecaead797a6e2fd4528977efb1d7cc187238240d4207b8d0996f",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/reality-case.yml",
@@ -22,7 +22,7 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "ae56d1751a67f7f6ed7810a84d080690f3be3d6f834a575d683bc31a935d5edc",
+      "sha256": "d8cbc877460f80d39eb1874e8d3a2cec60ec8f281d8900b636d56274a46acb02",
       "executable": false
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "path": "CURRENT.md",
-      "sha256": "67f14c3b6836237e0a10aac838b07e9413e2065b94f605223c400454fddaa164",
+      "sha256": "c1245fd4625b446d9a05d2578875043b1f51cefa528a1a7458db4d47324a4836",
       "executable": false
     },
     {
@@ -77,12 +77,17 @@
     },
     {
       "path": "docs/app-hosting.md",
-      "sha256": "ea9ac4a7f58579d36304c46801c97ecc5a73a1e3167e5c6ebb275ea8fd1b42f1",
+      "sha256": "2e6f4ec9fb3bc308eadb277219e5d087219c28a2ccc70ebd5540a9c8fd5d2dc3",
       "executable": false
     },
     {
       "path": "docs/architecture-review.md",
-      "sha256": "d56e8c7915bac464b195d8baa021e49fa096d0a615791621f7cf19f62f612d74",
+      "sha256": "39acc6acfb520ab7b29052fe04cef7744cb9a188b1916074cfa6e9cb3cdb4031",
+      "executable": false
+    },
+    {
+      "path": "docs/behavior-and-permissions.md",
+      "sha256": "5064e2e34255833a1d749cc490e3ba6921a29f851341cf8a0a4c80c2ff65214e",
       "executable": false
     },
     {
@@ -97,12 +102,17 @@
     },
     {
       "path": "docs/development-model.md",
-      "sha256": "1df5abb8a29fe5311da83978c0cadac1b52c96fc78d3739814e0d3de89a27b4a",
+      "sha256": "c87a8d8338825cc67665bfd925e2acb6a1462d2da5c48863ece6fb89fdf01eee",
       "executable": false
     },
     {
       "path": "docs/friends.md",
       "sha256": "e7068ee2164465272535537154b0a24473efa300f60e53a4eeee6414365e9da3",
+      "executable": false
+    },
+    {
+      "path": "docs/hosted-entry.md",
+      "sha256": "24b36d9ce8723b45dfcca1edfba6219b11a01d76f8389b03b93aa205bdd7d696",
       "executable": false
     },
     {
@@ -117,12 +127,17 @@
     },
     {
       "path": "docs/plugin-installation.md",
-      "sha256": "e6dd894c14f8e4c73694d4f035f26b20aa1016346b0af5143d94a74a6f64d45f",
+      "sha256": "8232977e8d843d5adbb9cf2bb8be67d21a2dff3356b75f0995bf65d238990403",
       "executable": false
     },
     {
       "path": "docs/ready-agents.md",
       "sha256": "3b076bee0ecf5f2097f8fb328ada00e28f4823101cc02226dd2f9fc0c2e3935a",
+      "executable": false
+    },
+    {
+      "path": "docs/recipient-recovery.md",
+      "sha256": "c7a75eb1f042a52d58c01df5465820c78780723c74bfda28324bb19739e6347e",
       "executable": false
     },
     {
@@ -142,7 +157,7 @@
     },
     {
       "path": "docs/shared-skills.md",
-      "sha256": "c55845de9ad400d61f95ddc87181aa60b68f358d6bce414c55ce3d2d4aaa4c43",
+      "sha256": "fa57cf9adf5afa6d57aa2f63e35298d82bb98b5653672585f8ea344fc60704f2",
       "executable": false
     },
     {
@@ -157,7 +172,7 @@
     },
     {
       "path": "docs/universal-plugin.md",
-      "sha256": "d881c203539c9949098949e40be0982fe6ddcfabfbbe932ceb8cbdf40cb20905",
+      "sha256": "bf23bdfb2f2832fa2b48e7443aad8706c334184f6c2568c32c00b502e532f4da",
       "executable": false
     },
     {
@@ -212,12 +227,12 @@
     },
     {
       "path": "registry/components.json",
-      "sha256": "a83d90d1b0c4593f468ecc8b330cdd6f318f2b5e0e088b65f7fd995c2b12f628",
+      "sha256": "6b9083859a01625c669ca1835cf816e5dcbcb4968184f682967dabcf98beae12",
       "executable": false
     },
     {
       "path": "registry/public-files.json",
-      "sha256": "ee3cf7e71d98094dbac4f9195f962b46a6e1a7ee4dda0c48e26404dcea30b9be",
+      "sha256": "90fe18574cadbdc3acae07e1622f4f13c27eb4d16686e1cc217dc38e53211b89",
       "executable": false
     },
     {
@@ -226,18 +241,33 @@
       "executable": false
     },
     {
+      "path": "skills/assistant-communication/SKILL.md",
+      "sha256": "3a0c0bac85ebc10e3d1b6fdfaf2517f59d59b988027dc04df6e5da76a94c7b3b",
+      "executable": false
+    },
+    {
       "path": "skills/attention-and-authority/SKILL.md",
-      "sha256": "83625d4af21af5bd748bb14e7cf446a35aadc9a3a4c914628890b672b6915646",
+      "sha256": "158e88f3ae9c1c9744cade67913bb364e42be40e381c470fd00379887f857010",
+      "executable": false
+    },
+    {
+      "path": "skills/attention-and-authority/references/messaging-targets.md",
+      "sha256": "6cbabac2c348c5d748190b6b2c890c86e6d58bfb8cd618eec02b81ea8b17d3f9",
+      "executable": false
+    },
+    {
+      "path": "skills/conversation-coordination/SKILL.md",
+      "sha256": "92cf4d6ca432ee00c0521257de5ade5d521bd6ebab10283008f2fe8db72d32e1",
       "executable": false
     },
     {
       "path": "skills/outcome-continuity/SKILL.md",
-      "sha256": "3c1e6c8b11309a8c29af521270f4243ca0ee0a5dd67f2dc73af070f939a015e5",
+      "sha256": "5204e5b411d8765325a4e350b63df72cc4975bfa83df2b80dbabe489cf5cd549",
       "executable": false
     },
     {
       "path": "skills/reality-learning/SKILL.md",
-      "sha256": "df822d68610c9d47a866afaa1ee027eae2401ad5b22ee4f1c03d77607bce4242",
+      "sha256": "49d34785afa65e712d88870c3aa8626cdeeb46a8b32d8864bc1921c2d1abf920",
       "executable": false
     },
     {
@@ -267,7 +297,7 @@
     },
     {
       "path": "tools/plugin_install.py",
-      "sha256": "edf0e80e476e18c1d74eb8d18b568ea249ebff339c1d9b4f1a036af449da7355",
+      "sha256": "8429da74b593828f1439209512b0808de33521122a72739834f35a71715bbc55",
       "executable": false
     },
     {

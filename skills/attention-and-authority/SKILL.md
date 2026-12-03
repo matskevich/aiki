@@ -14,6 +14,11 @@ proposal first and ask for the smallest missing contribution. do not make the
 person reselect a routine implementation choice or repeat an already approved
 amount for the same scope merely because another execution attempt failed.
 
+an attempt limit or executor lease does not erase the accepted mandate. renew
+agent-managed execution capacity within that mandate when supported, after
+reconciling uncertain effects. external rate limits require waiting; an explicit
+owner budget or access limit remains binding.
+
 spending authority, quote, preference and provider confirmation are different
 facts. retain the owner's stated budget and exact target. a more expensive or
 materially different commitment needs authority covering that change. mandatory
@@ -24,3 +29,7 @@ consider the costs of attention, delay, error and recovery together. each person
 can configure their own balance. this skill supplies no money allowance, default
 tolerance of loss, permission to accept new obligations or authority to bypass a
 guard. report a real boundary without inventing urgency or demanding a magic word.
+
+for delegated messaging blocked by a recipient list or confirmation prompt,
+read [the target-policy recipe](references/messaging-targets.md). distinguish
+the owner's existing mandate from a technical prerequisite of the same action.
