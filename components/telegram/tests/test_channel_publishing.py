@@ -9,7 +9,7 @@ import mcp_channel_publishing as mod
 
 
 class MCP:
-    def tool(self):
+    def tool(self, **_):
         return lambda fn: fn
 
 
