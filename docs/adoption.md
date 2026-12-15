@@ -2,7 +2,8 @@
 
 begin with one useful outcome and your existing client. public source and an
 installation recipe are prerequisites for a public installation claim. the public
-telegram provider is the available starting implementation in this release.
+telegram provider, bundled as [components/telegram](telegram-component.md), is the
+available starting implementation in this release.
 other entries describe existing private implementations or portable patterns.
 
 ## first component

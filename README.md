@@ -55,7 +55,7 @@ marked separately from the product path.
 
 | piece | purpose | source and present boundary |
 | --- | --- | --- |
-| telegram mcp | bounded reads and guarded actions in chats, groups and topics | [tg-mcp-guarded](https://github.com/matskevich/tg-mcp-guarded), public provider |
+| telegram mcp | bounded reads and guarded actions in chats, groups and topics | [components/telegram](components/telegram/README.md), public, bundled; [install](docs/telegram-component.md) |
 | whatsapp mcp | message context and provider-specific operations | [whatsapp-mcp](https://github.com/matskevich/whatsapp-mcp), private source |
 | agent connectors | capability catalog, browser/android adapters, tasks, orchestration and watches | [agent-connectors](https://github.com/matskevich/agent-connectors), private source |
 | operations and skills | task conventions, context retrieval and delegated follow-through | [dima-ops](https://github.com/matskevich/dima-ops), private source |

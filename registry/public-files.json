@@ -21,6 +21,7 @@
     "RELEASE.json",
     "skills/*/SKILL.md",
     ".github/ISSUE_TEMPLATE/*.yml",
-    "skills/attention-and-authority/references/messaging-targets.md"
+    "skills/attention-and-authority/references/messaging-targets.md",
+    "components/telegram/*"
   ]
 }

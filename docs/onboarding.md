@@ -24,7 +24,7 @@
 это первый поисковый опыт. полное подключение telegram дополнительно проходит
 [входящие, продолжение дела и восстановление](telegram-activation.md);
 поисковый опыт сам по себе их не включает.
-[общий вход и установка](plugin-installation.md), [telegram-компонент](https://github.com/matskevich/tg-mcp-guarded).
+[общий вход и установка](plugin-installation.md), [telegram-компонент](telegram-component.md).
 
 ## 2. «собери дело из разных разговоров»
 
