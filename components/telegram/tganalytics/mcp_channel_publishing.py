@@ -60,7 +60,7 @@ def minimal_role(role, enabled, accept_platform_ban_users=False):
 
 
 def register_read(mcp, ctx):
-    @mcp.tool()
+    @mcp.tool(annotations={"readOnlyHint": True, "destructiveHint": False})
     async def tg_get_channel_member_rights(group: str, user: str, expected_channel_id: int,
                                           expected_user_id: int, expected_actor_id: int) -> dict:
         """Read exact channel member admin flags. No access hashes, phones or writes."""

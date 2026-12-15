@@ -2,8 +2,8 @@
   "schema_version": 1,
   "product": "aiki",
   "channel": "public",
-  "version": "0.1.8-telegram.1",
-  "content_sha256": "0d116d966022f8726fc5e59cdc26bef75aaa83126d228ba8e3fb4f66ebd8ac17",
+  "version": "0.1.8-telegram.2",
+  "content_sha256": "5d5eb588270be2e79ab149d11ed18bd2af34e135f7c7398b2e9d17bb678a5b0b",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/reality-case.yml",
@@ -72,7 +72,7 @@
     },
     {
       "path": "components/telegram/EXPORT.json",
-      "sha256": "493dce65c99401d99c2b65fa64303baceded6520fcbe8fda51674a52d9500402",
+      "sha256": "9d0de32f92ca358230602744f4757b01e9eee82fc0cf75af0747d7ae14b54389",
       "executable": false
     },
     {
@@ -327,7 +327,7 @@
     },
     {
       "path": "components/telegram/tests/test_channel_publishing.py",
-      "sha256": "46f1ddc803f98649c0273824788a7fdeec745433931019d082c4b14849a889d6",
+      "sha256": "13b77ede32ff79f628c97c70d8b74d63fec995ef5c9b703689ed04d31ad85119",
       "executable": false
     },
     {
@@ -461,6 +461,11 @@
       "executable": false
     },
     {
+      "path": "components/telegram/tests/test_read_tool_annotations.py",
+      "sha256": "dba2c081a1a129ead3c9ccaf158319f17c649963cabcccc7beafbf3d87bded61",
+      "executable": false
+    },
+    {
       "path": "components/telegram/tests/test_render_mcp_config.py",
       "sha256": "e9da5a3850b0d8a9b548baccc6ce0197568b81a31e6d86dcdf51837e8a54eb8c",
       "executable": false
@@ -532,7 +537,7 @@
     },
     {
       "path": "components/telegram/tganalytics/mcp_channel_publishing.py",
-      "sha256": "9aae964f9791fa5f78c710e564b924a2c6f06f4663b0fa552220a6cc7554e5b4",
+      "sha256": "7fcde53ee00f9718b82cb86793485a12b271894e2a02e581864f8f90054083e8",
       "executable": false
     },
     {
@@ -572,7 +577,7 @@
     },
     {
       "path": "components/telegram/tganalytics/mcp_server_read.py",
-      "sha256": "6aed29b851274f0ea233af06a01f3c4ed10693be1bccdca067c438c3b77f4d23",
+      "sha256": "481167ef84de99c6ee105a5fb903a57d7e64745f4e83b72010cea1c0d3296b78",
       "executable": false
     },
     {

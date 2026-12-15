@@ -2,7 +2,7 @@
   "schema_version": 1,
   "component": "telegram",
   "source": "private tg-mcp-guarded",
-  "source_revision": "7ab7fd61a9ff0dea311ba7ea46322ad8360b75bf",
+  "source_revision": "22532053094cb0cf714aa367eeba5235fbfebe77",
   "history": "not_exported",
   "privacy_gate": "passed",
   "files": [
@@ -216,7 +216,7 @@
     },
     {
       "path": "tests/test_channel_publishing.py",
-      "sha256": "46f1ddc803f98649c0273824788a7fdeec745433931019d082c4b14849a889d6"
+      "sha256": "13b77ede32ff79f628c97c70d8b74d63fec995ef5c9b703689ed04d31ad85119"
     },
     {
       "path": "tests/test_conversation_reply_budget.py",
@@ -323,6 +323,10 @@
       "sha256": "4fa79b6efefbe1bdeeddd52a732e6ae19a33c07ba971b902f953152c7aedb9e6"
     },
     {
+      "path": "tests/test_read_tool_annotations.py",
+      "sha256": "dba2c081a1a129ead3c9ccaf158319f17c649963cabcccc7beafbf3d87bded61"
+    },
+    {
       "path": "tests/test_render_mcp_config.py",
       "sha256": "e9da5a3850b0d8a9b548baccc6ce0197568b81a31e6d86dcdf51837e8a54eb8c"
     },
@@ -380,7 +384,7 @@
     },
     {
       "path": "tganalytics/mcp_channel_publishing.py",
-      "sha256": "9aae964f9791fa5f78c710e564b924a2c6f06f4663b0fa552220a6cc7554e5b4"
+      "sha256": "7fcde53ee00f9718b82cb86793485a12b271894e2a02e581864f8f90054083e8"
     },
     {
       "path": "tganalytics/mcp_group_admin.py",
@@ -412,7 +416,7 @@
     },
     {
       "path": "tganalytics/mcp_server_read.py",
-      "sha256": "6aed29b851274f0ea233af06a01f3c4ed10693be1bccdca067c438c3b77f4d23"
+      "sha256": "481167ef84de99c6ee105a5fb903a57d7e64745f4e83b72010cea1c0d3296b78"
     },
     {
       "path": "tganalytics/pyproject.toml",

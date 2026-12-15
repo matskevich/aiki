@@ -33,10 +33,13 @@ SERVER_NAME = os.environ.get("TG_MCP_SERVER_NAME", "tganalytics-read")
 ALLOW_SESSION_SWITCH = os.environ.get("TG_ALLOW_SESSION_SWITCH", "1") == "1"
 
 mcp = FastMCP(SERVER_NAME)
+# read tools do not change telegram or local server state; aiki and other
+# clients import only tools that declare readOnlyHint explicitly.
+READ_ONLY = {"readOnlyHint": True, "destructiveHint": False}
 ctx = MCPServerContext(allow_session_switch=ALLOW_SESSION_SWITCH, server_profile="read")
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_events(after_seq: int = 0, limit: int = 20, timeout_seconds: int = 0) -> dict:
     """Read/wait on a local durable incoming-event stream, without polling Telegram.
 
@@ -52,7 +55,7 @@ async def tg_get_events(after_seq: int = 0, limit: int = 20, timeout_seconds: in
     return await read_event_socket(path, after_seq, limit, timeout_seconds)
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_list_sessions() -> dict:
     """List available Telegram sessions in data/sessions/."""
     return await ctx.list_sessions()
@@ -64,7 +67,7 @@ async def tg_use_session(session_name: str) -> dict:
     return await ctx.use_session(session_name)
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_group_info(group: str) -> dict:
     """Get info about a Telegram dialog target (group/channel/direct chat)."""
     manager = await ctx.get_manager()
@@ -72,7 +75,7 @@ async def tg_get_group_info(group: str) -> dict:
     return result or {"error": "Group not found"}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_participants(group: str, limit: int = 100) -> dict:
     """Get participants of a Telegram group (id, username, first_name, is_premium, ...)."""
     manager = await ctx.get_manager()
@@ -80,7 +83,7 @@ async def tg_get_participants(group: str, limit: int = 100) -> dict:
     return {"count": len(participants), "participants": participants}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_search_participants(group: str, query: str, limit: int = 50) -> dict:
     """Search group participants by name or username."""
     manager = await ctx.get_manager()
@@ -88,7 +91,7 @@ async def tg_search_participants(group: str, query: str, limit: int = 50) -> dic
     return {"count": len(participants), "participants": participants}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_messages(
     group: str,
     limit: int = 100,
@@ -117,7 +120,7 @@ async def tg_get_messages(
         })) from None
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_topic_messages(
     group: str, topic_id: int, limit: int = 100, offset_id: int = 0
 ) -> dict:
@@ -163,7 +166,7 @@ async def tg_get_topic_messages(
                                    "read_outcome": failure.outcome})) from None
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_messages_since(group: str, cutoff_iso: str, limit: int = 0) -> dict:
     """Get messages from newest to oldest until cutoff_iso (YYYY-MM-DD or ISO datetime)."""
     manager = await ctx.get_manager()
@@ -173,7 +176,7 @@ async def tg_get_messages_since(group: str, cutoff_iso: str, limit: int = 0) -> 
     return {"count": len(messages), "messages": messages, "cutoff_iso": cutoff_iso}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_search_messages(
     group: str,
     query: str,
@@ -199,7 +202,7 @@ async def tg_search_messages(
     }
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_search_global_messages(
     query: str,
     limit: int = 100,
@@ -223,7 +226,7 @@ async def tg_search_global_messages(
     }
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_message_count(group: str) -> dict:
     """Get total number of messages in a Telegram dialog target."""
     manager = await ctx.get_manager()
@@ -233,7 +236,7 @@ async def tg_get_message_count(group: str) -> dict:
     return {"group": group, "error": "Could not retrieve message count"}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_group_creation_date(group: str) -> dict:
     """Get approximate creation date of a Telegram dialog target (via first message)."""
     manager = await ctx.get_manager()
@@ -243,7 +246,7 @@ async def tg_get_group_creation_date(group: str) -> dict:
     return {"group": group, "error": "Could not determine creation date"}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_my_dialogs(limit: int = 100, dialog_type: str = "all") -> dict:
     """List groups, channels and chats the current account is a member of."""
     manager = await ctx.get_manager()
@@ -251,7 +254,7 @@ async def tg_get_my_dialogs(limit: int = 100, dialog_type: str = "all") -> dict:
     return {"count": len(dialogs), "dialogs": dialogs}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_resolve_username(username: str) -> dict:
     """Resolve a Telegram @username to user/channel/chat info (id, type, name)."""
     manager = await ctx.get_manager()
@@ -259,7 +262,7 @@ async def tg_resolve_username(username: str) -> dict:
     return result or {"error": f"Could not resolve username '{username}'"}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_user_by_id(user_id: int) -> dict:
     """Get user info by numeric Telegram ID."""
     await ctx.get_manager()
@@ -278,7 +281,7 @@ async def tg_get_user_by_id(user_id: int) -> dict:
         return {"error": str(exc)}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_search_contacts(query: str, limit: int = 50) -> dict:
     """Search Telegram contacts/global contacts by query without mutating contacts."""
     await ctx.get_manager()
@@ -349,7 +352,7 @@ async def tg_search_contacts(query: str, limit: int = 50) -> dict:
         return {"error": str(exc)}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_contacts(limit: int = 5000) -> dict:
     """List Telegram account contacts with visible phone fields; read-only."""
     await ctx.get_manager()
@@ -387,7 +390,7 @@ async def tg_get_contacts(limit: int = 5000) -> dict:
         return {"error": str(exc)}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_saved_contacts(limit: int = 5000) -> dict:
     """List saved/imported phone contacts; read-only."""
     await ctx.get_manager()
@@ -434,7 +437,7 @@ async def tg_download_media(
     return {"success": False, "error": "Download failed or message has no media"}
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_stats() -> dict:
     """Get anti-spam statistics (API calls, flood waits, quotas, latency histogram)."""
     limiter = get_rate_limiter()
@@ -445,13 +448,13 @@ async def tg_get_stats() -> dict:
     }
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_auth_status() -> dict:
     """Check whether current/default Telegram session is authorized."""
     return await ctx.auth_status()
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_full_message(group: str, message_id: int, text_offset: int = 0,
                               text_limit: int = 16000) -> dict:
     """Read exact full text/rich tree, media, entities and reply identity.
@@ -472,7 +475,7 @@ async def tg_get_full_message(group: str, message_id: int, text_offset: int = 0,
     return result
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_discussion_root(channel: str, channel_post_id: int) -> dict:
     """Resolve exact post to its forwarded linked-discussion root, not the post id.
 
@@ -484,7 +487,7 @@ async def tg_get_discussion_root(channel: str, channel_post_id: int) -> dict:
 
 
 
-@mcp.tool()
+@mcp.tool(annotations=READ_ONLY)
 async def tg_get_forum_topics(group: str, limit: int = 100) -> dict:
     """Read bounded forum topic ids/titles and owner access independently of actions."""
     from tganalytics.infra.forum_schema import GetForumTopicsRequest, GetForumTopicsByIDRequest
