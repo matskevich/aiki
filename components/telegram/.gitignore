@@ -1,0 +1,61 @@
+venv/
+
+# Environment variables
+.env
+.envrc
+.env.local
+.env.production
+
+# Telegram session files
+*.session
+data/sessions/
+
+# Runtime data
+data/export/
+data/logs/
+data/anti_spam/
+data/downloads/
+data/*.html
+data/*.png
+tganalytics/data/
+
+# Local one-off analysis scripts
+scripts/analyze_chat.py
+scripts/visualize_chat.py
+scripts/visualize_chat_interactive.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+
+# local state and patch recovery artifacts
+data/
+*.orig
+*.rej
+*.bak
+.mcp.local.json
+security-report.json
+bandit-report.json
+
+# isolated development and private acceptance receipts
+.private/

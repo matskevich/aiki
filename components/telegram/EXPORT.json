@@ -1,0 +1,494 @@
+{
+  "schema_version": 1,
+  "component": "telegram",
+  "source": "private tg-mcp-guarded",
+  "source_revision": "7ab7fd61a9ff0dea311ba7ea46322ad8360b75bf",
+  "history": "not_exported",
+  "privacy_gate": "passed",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "db315b8573b863f4d3fa1a8dcad0c3eaa11a368baf04589f6b76a234ebe2a2b6"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "bb3c797374fee41be0d263dbd46ddcfdcf904533df294950cdcea060554ebb93"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "f56c7b3b4cd9f2de1dda36ebb8c3a09d57938020d0f20ab3c599aafb4cf2cc16"
+    },
+    {
+      "path": "Makefile",
+      "sha256": "92eb11bdc3f320bed258dab49ac24445b2084475395bed20dc8f566d4d5c0c70"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d6bf3ba6b1f63aae9f9b5019cf14981bfca63285dbfff5c4ffffeecf2eeaa9bb"
+    },
+    {
+      "path": "docs/ACTION_POLICY_TOGGLES.md",
+      "sha256": "ee536904bfdf2892e6e3f3fd8370e6b6e74161f2dd9aa50a1e477ec39eac2e32"
+    },
+    {
+      "path": "docs/AGENT_PLAYBOOK.md",
+      "sha256": "73482e599f3e2535737a64579c20ad47fff8b8f7d3178cace97c7ef85d35841e"
+    },
+    {
+      "path": "docs/AGENT_START.md",
+      "sha256": "0803bb717c99fd8bcced0501536b479b8d3fe1d7e295b898e7bd1426283ed6c5"
+    },
+    {
+      "path": "docs/ANTISPAM_SECURITY.md",
+      "sha256": "9e067a9205f9d38bbc860abdcf3a1b55d59892c37ab9c512395182deed71bfa5"
+    },
+    {
+      "path": "docs/DM_MEDIA_DOWNLOAD_FALLBACK.md",
+      "sha256": "25be466aa438692983236cd2f5ad599dc23d5c865c419871ebbac3d321d4f2de"
+    },
+    {
+      "path": "docs/EVENT_RECEIVER.md",
+      "sha256": "8499888ccd42debb3f016c65d377e1cef82831eaea1cf1fb7de3c19ddb05cad1"
+    },
+    {
+      "path": "docs/FORUM_TOPIC_LIFECYCLE.md",
+      "sha256": "9b34ff8970d3f637c99d53f27719c1d58aa3c3f8ccb7cb0796d0f681f174c25d"
+    },
+    {
+      "path": "docs/GROUP_CREATION_DATE.md",
+      "sha256": "3047db5e6e07409013673db7b73134c5448fa86435abc4024f8c60e6a68e334e"
+    },
+    {
+      "path": "docs/GROUP_MIGRATION.md",
+      "sha256": "eed78bc4cb9f4701e61b6dd6eb579a1b9c2532a1838d365fb82b627db6d18212"
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "sha256": "c69fc902655abd67aead2625bf7b679738749b179aa923a33b400c9827b7e545"
+    },
+    {
+      "path": "docs/PRIVATE_CHANNELS.md",
+      "sha256": "59830dbe2794f087def50752b1d3b548f586a980abbdc91d2813bc2c0c97fa34"
+    },
+    {
+      "path": "docs/PRIVATE_GROUP_CREATION.md",
+      "sha256": "50822cfc0006729f996870a9a1693c91a88c30dea5f35c18207b48127505ae57"
+    },
+    {
+      "path": "docs/REACTION_READ.md",
+      "sha256": "02e087adea0ceffa51d8ca27abc3897fe9c0a105174673493189dc066533073c"
+    },
+    {
+      "path": "docs/READ_OUTCOMES.md",
+      "sha256": "7386c1218baf2a85e7011c10dcb04ebfe66331af21a381f352eba6cd137f3e24"
+    },
+    {
+      "path": "docs/RECIPES.md",
+      "sha256": "cc10c015376ea543c1f0e2a0e1bbdfef720ce28ff00560bdb0b06e48d4910f51"
+    },
+    {
+      "path": "docs/RICH_PUBLICATION.md",
+      "sha256": "b5ebbc5d9effdd7064da15779365ef628242f04b709e8485bdfea2f1b2e93e41"
+    },
+    {
+      "path": "docs/RUNTIME_OPS.md",
+      "sha256": "4653b1f3f5c8149a352c1f5e8467cdbc5f51ad5f787eeb9e1f26c656e0a51f0c"
+    },
+    {
+      "path": "docs/SECURITY.md",
+      "sha256": "a3a8429bcd5530dcb2926cb288db92f69bd237c8a36c75f3aa9cb2109841f96e"
+    },
+    {
+      "path": "docs/TIME_BOUNDED_WRITE_LANES.md",
+      "sha256": "a6bf1acfba39fe593bc679518188fbfdadea491ba75ffb47a8cb988db65f6126"
+    },
+    {
+      "path": "docs/adr/000-id-is-primary-key.md",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "env.example",
+      "sha256": "78d78ae18699bcc63d8f68f26b4b7bca0e70cfa9297fd5156c8bbbf591384b22"
+    },
+    {
+      "path": "pytest.ini",
+      "sha256": "29ba4da2ca51745e48c156a11c9a50bd4e0005986eefed9f59d292eb1a5aa43c"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "3ec3765e8c702816ebbe00225001c9dd6d10a836b29c4d15971f7fe10be1ad32"
+    },
+    {
+      "path": "scripts/check_anti_spam_compliance.py",
+      "sha256": "5576829a14c85082360808ab8d468f5e0d6d8d1993ccbd2e37d0651cb532b241"
+    },
+    {
+      "path": "scripts/check_env.py",
+      "sha256": "5e81fbb95953bef8f8b2ef32037b82bc8fec09dc5a82cd768d98e2eba5823aa2"
+    },
+    {
+      "path": "scripts/check_protocol_compatibility.py",
+      "sha256": "700160660326f8489ad1e834e446d28ba39d4633710a486ec7e1818cd7e90c86"
+    },
+    {
+      "path": "scripts/check_session_paths.py",
+      "sha256": "ecde3465deb2538fb2f8a09804d2466278a29f28f0783aae8713d80f53a4fd6f"
+    },
+    {
+      "path": "scripts/check_tg_mcp.sh",
+      "sha256": "ff856943f7800d3a511d16055b55eaea81ad55012464c41f73507ad2754f4922"
+    },
+    {
+      "path": "scripts/create_session_qr.py",
+      "sha256": "54a1a404ea16996c62eba135e0fcebe1ace160c3abafde23a7a745ca89913405"
+    },
+    {
+      "path": "scripts/hub_read_shadow.py",
+      "sha256": "34583cc933b1b45ce0e9563e2496a9c88b19d1ae22fe85dfffa57e5e4c789dc5"
+    },
+    {
+      "path": "scripts/hub_shadow_watch.py",
+      "sha256": "ce9cab516e686b75de3e1cb8099495cbf49e3a21676450ce1245193317d47c01"
+    },
+    {
+      "path": "scripts/prune_runtime_sessions.py",
+      "sha256": "29d0219ac561fdaad05d04c6633b63697aaa2aea128b6cf6e525641efd6951bb"
+    },
+    {
+      "path": "scripts/reconcile_rich_rejection.py",
+      "sha256": "4ebba8e024828ddc26f2d99baa8c0d738f8588d17e18ff7a1bcf1387ec889bc4"
+    },
+    {
+      "path": "scripts/render_mcp_config.py",
+      "sha256": "12123b801c66da57433a3df20d8b2bb9b6dec6c1dd7c74f14891ae3bc1487864"
+    },
+    {
+      "path": "scripts/security_check.py",
+      "sha256": "b82b5f4bf74bcaa4c5a68a503b6aca4609465ff088bc8107c445f74e03d31522"
+    },
+    {
+      "path": "scripts/sync_env.py",
+      "sha256": "1cd3c806b83bd89c5e2f3a4cab0406d7d4bc2f473f60f1d518120fed04175089"
+    },
+    {
+      "path": "scripts/telegram_event_receiver.py",
+      "sha256": "d20c9dcf683b6a3d86265c4a0432fa3fe0f6e10603ffe31c7a94876193aa75eb"
+    },
+    {
+      "path": "scripts/tg_action_bridge.py",
+      "sha256": "3a289796ee163ae686fb6d658361f2ba182f857b9e4a72ae5347b6a7beb771cc"
+    },
+    {
+      "path": "skills/tg-assistant-voice/SKILL.md",
+      "sha256": "1faceaaad115a1b76a646f78b4f7561130925eb507f7acf20fd3b08ccf3bba1c"
+    },
+    {
+      "path": "skills/tg-guarded-actions/SKILL.md",
+      "sha256": "1bbab2873735426a293d6ef1e97d424016663d1c981fc45791303e42209197d0"
+    },
+    {
+      "path": "skills/tg-read-context/SKILL.md",
+      "sha256": "700e1cd768a694eb5b6b007a8c0b9d359ba344f6fe9a65f966018003e1a80304"
+    },
+    {
+      "path": "skills/tg-voice-notes/SKILL.md",
+      "sha256": "506991627254db18434e7de6ff9795a4883ca8c240ffdf32c2988c0b2796d6cd"
+    },
+    {
+      "path": "tests/__init__.py",
+      "sha256": "b042a6107b53522391c991a1c4f4f2fa1d8d7ee2a26f9f2fc27ec85a7ef25730"
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "64749c0296ccb9970af9e30f8dc92e078e14a49c298c450e0c536c6ab6ebb48f"
+    },
+    {
+      "path": "tests/core/test_metrics_sanity.py",
+      "sha256": "c89c793c559fc1110060c058db041c373255a00a7880e0784a182dbba2c3585a"
+    },
+    {
+      "path": "tests/read_outcome_fixture.py",
+      "sha256": "1e4e3a78c3e68240d6ac766b4e4c078f7320c61addc8558b63f0c832f831e04c"
+    },
+    {
+      "path": "tests/test_bot_actions.py",
+      "sha256": "9c7ec17c96c9516fab1286388b84bf5bf59e063903b3b90ccfef45b03ec5eda3"
+    },
+    {
+      "path": "tests/test_channel_publishing.py",
+      "sha256": "46f1ddc803f98649c0273824788a7fdeec745433931019d082c4b14849a889d6"
+    },
+    {
+      "path": "tests/test_conversation_reply_budget.py",
+      "sha256": "9ea35bc1187bd1f985f411ae7d4be909f1aeaa1a9bf1f60f1c331bd6461f1dab"
+    },
+    {
+      "path": "tests/test_event_peer_bootstrap.py",
+      "sha256": "2e25b3f93bf1e94107f8f47ba891700f3105a6c78f0c2cd0cf6193b5a466d7cb"
+    },
+    {
+      "path": "tests/test_event_receiver.py",
+      "sha256": "93e19a89465a8eef20acfc7e190de0d68586d5e585159029e1b01089ed4c6906"
+    },
+    {
+      "path": "tests/test_file_document_delivery.py",
+      "sha256": "3bed98c98556f49f9b6cfb9d4a9c05deec6083d56e4e8f7ddb3d128fbb524ca8"
+    },
+    {
+      "path": "tests/test_forum_actions.py",
+      "sha256": "052c10df048c77ec0289cad1129b399e5a98ede6c465005c50fb560fa77664e0"
+    },
+    {
+      "path": "tests/test_forum_topic_lifecycle.py",
+      "sha256": "f94a94c0ba32db57ceef87598ea4bad901d542b4bc9c6f3d65f7827e0da4e49a"
+    },
+    {
+      "path": "tests/test_group_admin.py",
+      "sha256": "3ff8a91f2371a4103fd61dcdfed6a4ce1c0d3a0e36623add08754ad4002b9441"
+    },
+    {
+      "path": "tests/test_group_creation_date.py",
+      "sha256": "cfbc1e277bc1af1b7b1fffb0aa8a3a7662cba0fac92749899e83da3c532ebc25"
+    },
+    {
+      "path": "tests/test_group_manager.py",
+      "sha256": "58ce45ab6f3b01cca12c977291d0e49c09c9c27b5709bae8b5a8b34820379e58"
+    },
+    {
+      "path": "tests/test_hub_read_rpc.py",
+      "sha256": "5ff3ad63ebec4c9d46a0b0fd909eba670c8f381979ed0f0bcf58e81ce4f1deae"
+    },
+    {
+      "path": "tests/test_limiter.py",
+      "sha256": "433ffbcfebf59242a313061e4f6e1d6d4d9661f744f9306600c6ed3f3f46ba75"
+    },
+    {
+      "path": "tests/test_managed_bot_requests.py",
+      "sha256": "db7c49169c769412f22ba3f4a8206c274a62d504287b242406a39e9975a94588"
+    },
+    {
+      "path": "tests/test_mcp_actions_confirmation.py",
+      "sha256": "a9c8e5b51188c309dcd4d9894536095d7fab8fcb24c9e51447eab696e3ebaa2c"
+    },
+    {
+      "path": "tests/test_mcp_actions_policy.py",
+      "sha256": "eb5b72e7c81eaef41e5b40e0ea196bd0b134c0cb63eb37dfe4643dcb117a2094"
+    },
+    {
+      "path": "tests/test_mcp_actions_state.py",
+      "sha256": "695663ea869dce8a790c23af06926314587a75c69d2282d97b2f36235bf953ce"
+    },
+    {
+      "path": "tests/test_mcp_actions_write_lane.py",
+      "sha256": "260d14d45884f7c95c4dd898a5277245fd1a6507028b4b1462c3e8d57101ea48"
+    },
+    {
+      "path": "tests/test_mcp_server_actions_batch.py",
+      "sha256": "588b08ce70f5de914e2f661f92ca5693d0ffaa1f91789fd90dfeaa3346ae8ae7"
+    },
+    {
+      "path": "tests/test_mcp_server_actions_safety.py",
+      "sha256": "87ec11128002e0c9779d17132da076a05fc334b27c05ffe25947bea2061254e2"
+    },
+    {
+      "path": "tests/test_mcp_server_common_account_guard.py",
+      "sha256": "9e861d94c4af73aee805a895cfe0e705f75dcb1a1ba6f5a28e5389c15634d81a"
+    },
+    {
+      "path": "tests/test_message_serialization.py",
+      "sha256": "991a6ce4b8ce8d66b0ce8fc920c22e135daac1340c5c5ec4bff5ac0e4b8cd8f7"
+    },
+    {
+      "path": "tests/test_migrate_basic_group.py",
+      "sha256": "61d6a2651abb43648284884b21f9d3db716283916c931f220517599f2be2b966"
+    },
+    {
+      "path": "tests/test_owner_message_quota.py",
+      "sha256": "27ed9c09f42f65e1dee66aa31ef486cb3027a1a738cae5ead26eed45952f8255"
+    },
+    {
+      "path": "tests/test_private_channel.py",
+      "sha256": "5b90af67ba3463956fdb3b8c61e597afd5264b1f21dd59af90e25942ce789319"
+    },
+    {
+      "path": "tests/test_read_outcome.py",
+      "sha256": "4be02c847f5304b601e27faea9f23c682184999be0e39394afc4ff92d9a99665"
+    },
+    {
+      "path": "tests/test_read_outcome_stdio.py",
+      "sha256": "a64504b71ed017a37672334605f3bc806361b1917df726271e6d86989294f4ee"
+    },
+    {
+      "path": "tests/test_read_reactions.py",
+      "sha256": "4fa79b6efefbe1bdeeddd52a732e6ae19a33c07ba971b902f953152c7aedb9e6"
+    },
+    {
+      "path": "tests/test_render_mcp_config.py",
+      "sha256": "e9da5a3850b0d8a9b548baccc6ce0197568b81a31e6d86dcdf51837e8a54eb8c"
+    },
+    {
+      "path": "tests/test_rich_publication.py",
+      "sha256": "ce189722adf308978e9f3fc9b64bff1cd2fd2d17b09777c9edd6b9845fd83854"
+    },
+    {
+      "path": "tests/test_runtime_ops_scripts.py",
+      "sha256": "988117756ce23780a409ab31de12fbdd2ed2316bc06a9a94b3df5a1d9990ed78"
+    },
+    {
+      "path": "tests/test_session_memory_mode.py",
+      "sha256": "6ec4749d0d1f27f2d9792701c4d3e607547c2b9a503d71b7c5e658da9c7a2336"
+    },
+    {
+      "path": "tests/test_session_path_preflight.py",
+      "sha256": "6f3ef07225c0c446a7bb8eb4c0961f01e646b6d1fd885f3b5e5575217fc99946"
+    },
+    {
+      "path": "tests/test_state_paths.py",
+      "sha256": "3f7ea1b6ce1e032768373ff45cd24065f3c7a561e20cd9cc7ffcc76ae5ab34f8"
+    },
+    {
+      "path": "tests/test_tele_client_runtime_prune.py",
+      "sha256": "d76c4a2a12473bc020e440607ce11a868c6c9b322bc116f7049fb109979b0278"
+    },
+    {
+      "path": "tests/test_tele_client_write_guard.py",
+      "sha256": "58928ff023b4d7aaa75576ca0f62619ca4573953d32074b29f6a85ff3c9369bd"
+    },
+    {
+      "path": "tests/test_tg_action_bridge.py",
+      "sha256": "fd771cb8752b685a35d15e3c9f1be42c84e0aabea61c01ba811df86927aaf1c0"
+    },
+    {
+      "path": "tests/test_topic_messages_read.py",
+      "sha256": "aef0677ce5783dcfbf7c8624a5a5e7c7e294536fc5a4bfe3019df972c16a3557"
+    },
+    {
+      "path": "tganalytics/mcp_actions_batch.py",
+      "sha256": "2dd22dfe7094f0eba3b0f864e600ffa3fc89d7927988156519a1e1aa1445a817"
+    },
+    {
+      "path": "tganalytics/mcp_actions_lane.py",
+      "sha256": "c1ffd40b76aad4955aa3ce03297d726c983139d52f9e5f2c36da3d919a8246bf"
+    },
+    {
+      "path": "tganalytics/mcp_actions_policy.py",
+      "sha256": "86fa8ade658ecbc4d75856452f30fdb48b906b0d3295d0d629aa15a65e6666e5"
+    },
+    {
+      "path": "tganalytics/mcp_actions_state.py",
+      "sha256": "b03f63798493a3129ad7d57286147698b79d1e4b6fe5b468ed840337de1e9602"
+    },
+    {
+      "path": "tganalytics/mcp_channel_publishing.py",
+      "sha256": "9aae964f9791fa5f78c710e564b924a2c6f06f4663b0fa552220a6cc7554e5b4"
+    },
+    {
+      "path": "tganalytics/mcp_group_admin.py",
+      "sha256": "211e77957d2173357aecd002504c75d03db1b02b76b0352a674f54a20db8f011"
+    },
+    {
+      "path": "tganalytics/mcp_private_channel.py",
+      "sha256": "9af06fb797d857ab9f845f95f87680ae1256571e1d8486feabfbe5768554b43f"
+    },
+    {
+      "path": "tganalytics/mcp_read_reactions.py",
+      "sha256": "9ed2512468062d638e353eab9ef076759fa520cdb399f975aa7ee36342b6e418"
+    },
+    {
+      "path": "tganalytics/mcp_rich_publication.py",
+      "sha256": "5894ed80da6bf4124647b2efbbaf0f0ea65b16f9a61a844d8bd2cddc5dfa8717"
+    },
+    {
+      "path": "tganalytics/mcp_server.py",
+      "sha256": "d7b029bc5da6ec3206f67d257b0d969bfcc58f371111ae7f419c2b19785fbce2"
+    },
+    {
+      "path": "tganalytics/mcp_server_actions.py",
+      "sha256": "0e7188b8093d35482521b58eaf4df3e85ef0233f7fd2bef58a08fd861be96cd7"
+    },
+    {
+      "path": "tganalytics/mcp_server_common.py",
+      "sha256": "bd20ce19e74ee780ade2127a52d43bdfd0fc9b0524841e86ed0b44c5ab517372"
+    },
+    {
+      "path": "tganalytics/mcp_server_read.py",
+      "sha256": "6aed29b851274f0ea233af06a01f3c4ed10693be1bccdca067c438c3b77f4d23"
+    },
+    {
+      "path": "tganalytics/pyproject.toml",
+      "sha256": "5c9d463f3aeecb5ab6fb71a54fdc87c55690a0062cf51f664ecbfde9405354c6"
+    },
+    {
+      "path": "tganalytics/tganalytics/__init__.py",
+      "sha256": "c850bfe3402ef4aed7f90934640c68f3739f1300676096a80919f62cfdc5888b"
+    },
+    {
+      "path": "tganalytics/tganalytics/config/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tganalytics/tganalytics/domain/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tganalytics/tganalytics/domain/bot_workflow.py",
+      "sha256": "71bef32f6103fc868256f2f9c08dc41fe284d577a160a3076df03963320bd791"
+    },
+    {
+      "path": "tganalytics/tganalytics/domain/groups.py",
+      "sha256": "a5878618b9e32db48fd3ea03059ddf8f5aa5b3db22fed904b5db973e358b637b"
+    },
+    {
+      "path": "tganalytics/tganalytics/domain/read_outcome.py",
+      "sha256": "54a8e200a5a00dfe4852f6d69ad4aa6b477e0a3299b8902ffed452cf56bc501b"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/event_socket.py",
+      "sha256": "dae39f73140cbae8734978b7f88a38a2f0f76590ed6b73f65b85ecae2a1c7308"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/event_spool.py",
+      "sha256": "0dd1265a1377ba5b2019247679be541e10484c8fc64720468a2156ba813ff4df"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/forum_schema.py",
+      "sha256": "76571d3640950b00fd065358270011c4ff9bedde33759d42587c741a0071ef99"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/limiter.py",
+      "sha256": "112dfdbfcb1565f975ae1e348a9c48d4890f72c5c1181e94cc8b9929ef666558"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/managed_bot.py",
+      "sha256": "cbe04dc5a17f67fbe36780a625e2c854f2e581a94e89a38554cb7d22c6f4b5ca"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/metrics.py",
+      "sha256": "d3612cd800e8e7e1a3c9b1f628bc43008ae3379d2503cabd37a681dfaf52974a"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/paths.py",
+      "sha256": "5ebe7d1f568e8c0e6b4256fc0b80d989a3e28bc38e05205e1db2dea6e13322fb"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/peer_subscription.py",
+      "sha256": "abdccb194b1a1f88b2959ec62570b7f7f1f53a6e0c47373284a2ca4eb5a0050a"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/reply_budget.py",
+      "sha256": "583297657a92c4d104b979f9b8fc6288791d1f7e6652428f23a80b92bb596183"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/rich_messages.py",
+      "sha256": "0581abfa74fe08caa7b4676a0cdd28096744a5c1399ea98e67546105b5602515"
+    },
+    {
+      "path": "tganalytics/tganalytics/infra/tele_client.py",
+      "sha256": "bedec176a74ec34fd2559c5bc868dc1b098c9bdb54324b96e83a718f36e539b8"
+    }
+  ]
+}

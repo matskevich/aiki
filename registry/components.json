@@ -9,18 +9,19 @@
       "title": "telegram reads and guarded actions",
       "role": "provider",
       "source": {
-        "repository": "https://github.com/matskevich/tg-mcp-guarded",
-        "visibility": "public"
+        "repository": "https://github.com/matskevich/aiki/tree/main/components/telegram",
+        "visibility": "public",
+        "path": "components/telegram"
       },
       "requires": [],
       "optional": [
         "conversation",
         "tasks"
       ],
-      "packaging": "public provider; use its own installation recipe",
+      "packaging": "sanitized export bundled in aiki; install with tools/telegram_install.py",
       "independent_acceptance": "not_verified",
       "live_status": "not_checked",
-      "recipe": "docs/adoption.md"
+      "recipe": "docs/telegram-component.md"
     },
     {
       "id": "whatsapp",

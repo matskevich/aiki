@@ -60,6 +60,9 @@ that bundle skill files. then keep using its normal update and rollback commands
 ## add a provider behind the same entry
 
 first use the selected provider's own installation recipe and your own account.
+for telegram, `python3 tools/telegram_install.py install` from an aiki checkout
+prepares the bundled component and writes its binding; see
+[telegram component](telegram-component.md).
 write a binding containing only its trusted launcher or endpoint and credential
 reference. an existing remote mcp example:
 
